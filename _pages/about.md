@@ -37,7 +37,7 @@ images:
 
 <span style="color:black;">欢迎<a href="/publications/">数理基础扎实</a>或<a href="/testbed/">工程能力突出</a>的你申请本科生科研项目、硕士/博士研究生以及<a href="https://postd.sjtu.edu.cn/info/1086/5905.htm">博士后研究员</a>。（如果有任何需要了解请给我发邮件） </span><a href="/opening/"><img src="/assets/img/details_icon.png" style="zoom:15%;"/></a>
 
-<span style="color:red;">2026年、2027年招收具有应用数学、人工智能、无人系统、航空航天、智慧能源等相关背景的硕士研究生。</span>
+<span style="color:red;">2027、2028年招收具有应用数学、人工智能、无人系统、航空航天、智慧能源等相关背景的硕士研究生。</span>
 
 I am interested in the **interplay** between the **structure** and **performance** of **complex interconnected systems**, including multidisciplinary scientific and engineering topics such as [**swarm intelligence**](https://en.wikipedia.org/wiki/Swarm_intelligence), [**embodied artificial intelligence**](https://www.techtarget.com/searchenterpriseai/definition/embodied-AI), [**multi-agent systems**](https://en.wikipedia.org/wiki/Multi-agent_system), [**swarm robotics**](https://en.wikipedia.org/wiki/Swarm_robotics), and [**complex networks**](https://en.wikipedia.org/wiki/Complex_network). 
 
@@ -62,8 +62,9 @@ I am interested in the **interplay** between the **structure** and **performance
 </div>
 <br/>
 <swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" pagination-dynamic-bullets="true" rewind="true">
-  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/swiper/1.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/swiper/1.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
   <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/swiper/2.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/swiper/11.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
   <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/swiper/9.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
   <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/swiper/3.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
   <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/swiper/4.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
