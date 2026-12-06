@@ -75,7 +75,6 @@ I am interested in the **interplay** between the **structure** and **performance
     <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/swiper/10.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
   </swiper-container>
 
-
 <br/>
 <p><div style="width:150px;"><script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=qibxuIgajyF4nPWLrgu8bXeBOCIc9V_830nNux3l7LI&cl=ffffff&w=a"></script>  </div></p>
 
